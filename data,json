@@ -1,0 +1,116 @@
+[
+  {
+    "fecha": "2025-01-01",
+    "tipo": "inamovible",
+    "nombre": "Año nuevo",
+    "descripcion": "El primer día del año marca el comienzo de un nuevo ciclo. Aunque no tiene connotación histórica argentina, es un día universal de reflexión, balance y esperanza para el futuro."
+  },
+  {
+    "fecha": "2025-03-03",
+    "tipo": "inamovible",
+    "nombre": "Carnaval",
+    "descripcion": "El Carnaval es una festividad de raíces paganas y religiosas, celebrada con desfiles, disfraces y música. En Argentina, especialmente en el norte, se viven con particular intensidad las tradiciones ancestrales ligadas al carnaval andino."
+  },
+  {
+    "fecha": "2025-03-04",
+    "tipo": "inamovible",
+    "nombre": "Carnaval",
+    "descripcion": "Segunda jornada del Carnaval. Se celebra la alegría popular antes del inicio de la Cuaresma, un tiempo de recogimiento en el calendario cristiano."
+  },
+  {
+    "fecha": "2025-03-24",
+    "tipo": "inamovible",
+    "nombre": "Día Nacional de la Memoria por la Verdad y la Justicia",
+    "descripcion": "Conmemora el golpe de Estado del 24 de marzo de 1976, que dio inicio a la dictadura cívico-militar más sangrienta de la historia argentina. Se honra a las víctimas del terrorismo de Estado y se renueva el compromiso con la democracia y los derechos humanos."
+  },
+  {
+    "fecha": "2025-04-02",
+    "tipo": "inamovible",
+    "nombre": "Día del Veterano y de los Caídos en la Guerra de Malvinas",
+    "descripcion": "Se recuerda el inicio de la guerra de Malvinas en 1982 y se rinde homenaje a los soldados argentinos que combatieron, muchos de ellos jóvenes conscriptos, y a quienes dejaron su vida en las islas."
+  },
+  {
+    "fecha": "2025-04-18",
+    "tipo": "inamovible",
+    "nombre": "Viernes Santo",
+    "descripcion": "Fecha cristiana que recuerda la crucifixión de Jesucristo. En Argentina, tiene fuerte arraigo cultural y espiritual, especialmente en zonas del interior donde se celebran vía crucis y otras manifestaciones religiosas."
+  },
+  {
+    "fecha": "2025-05-01",
+    "tipo": "inamovible",
+    "nombre": "Día del Trabajador",
+    "descripcion": "Jornada internacional de homenaje a la lucha obrera. En Argentina, tiene una profunda tradición vinculada al movimiento sindical y a los derechos laborales conquistados desde comienzos del siglo XX."
+  },
+  {
+    "fecha": "2025-05-02",
+    "tipo": "puente",
+    "nombre": "Puente turístico no laborable",
+    "descripcion": "Día no laborable dispuesto para fomentar el turismo interno, promoviendo la actividad económica regional mediante fines de semana largos."
+  },
+  {
+    "fecha": "2025-05-25",
+    "tipo": "inamovible",
+    "nombre": "Día de la Revolución de Mayo",
+    "descripcion": "Conmemora la formación del primer gobierno patrio en 1810. Marca el inicio del proceso de independencia del Virreinato del Río de la Plata respecto de la corona española."
+  },
+  {
+    "fecha": "2025-06-16",
+    "tipo": "trasladable",
+    "nombre": "Paso a la Inmortalidad del General Martín Güemes",
+    "descripcion": "Se recuerda la muerte del general salteño Martín Miguel de Güemes, figura clave de la Guerra de la Independencia en el norte argentino, que con sus gauchos frenó las invasiones realistas."
+  },
+  {
+    "fecha": "2025-06-20",
+    "tipo": "inamovible",
+    "nombre": "Paso a la Inmortalidad del General Manuel Belgrano",
+    "descripcion": "En homenaje al creador de la bandera nacional y prócer de la independencia. Falleció el 20 de junio de 1820, fecha en la que se reafirma el símbolo patrio."
+  },
+  {
+    "fecha": "2025-07-09",
+    "tipo": "inamovible",
+    "nombre": "Día de la Independencia",
+    "descripcion": "Se celebra la declaración formal de la independencia en 1816, firmada en el Congreso de Tucumán. Es uno de los hitos fundamentales de la soberanía nacional."
+  },
+  {
+    "fecha": "2025-08-15",
+    "tipo": "puente",
+    "nombre": "Puente turístico no laborable",
+    "descripcion": "Jornada agregada para extender el fin de semana con fines turísticos y de reactivación económica en distintos puntos del país."
+  },
+  {
+    "fecha": "2025-08-17",
+    "tipo": "trasladable",
+    "nombre": "Paso a la Inmortalidad del Gral. José de San Martín",
+    "descripcion": "Se rinde homenaje al Libertador de América, José de San Martín, fallecido en 1850. Su gesta emancipadora fue clave para la independencia de Argentina, Chile y Perú."
+  },
+  {
+    "fecha": "2025-10-12",
+    "tipo": "trasladable",
+    "nombre": "Día del Respeto a la Diversidad Cultural",
+    "descripcion": "Originalmente llamado Día de la Raza, esta fecha resignifica el encuentro de culturas tras la llegada de los europeos a América, promoviendo el reconocimiento y respeto de los pueblos originarios."
+  },
+  {
+    "fecha": "2025-11-21",
+    "tipo": "puente",
+    "nombre": "Puente turístico no laborable",
+    "descripcion": "Día no laborable asignado estratégicamente para fomentar el turismo y el descanso de los trabajadores."
+  },
+  {
+    "fecha": "2025-11-24",
+    "tipo": "trasladable",
+    "nombre": "Día de la Soberanía Nacional",
+    "descripcion": "Recuerda la Batalla de la Vuelta de Obligado en 1845, en la que fuerzas argentinas resistieron la invasión anglo-francesa. Es un símbolo de la defensa de la soberanía nacional."
+  },
+  {
+    "fecha": "2025-12-08",
+    "tipo": "inamovible",
+    "nombre": "Día de la Inmaculada Concepción de María",
+    "descripcion": "Celebración religiosa profundamente arraigada en la cultura católica argentina, en la que se honra a la Virgen María como concebida sin pecado original."
+  },
+  {
+    "fecha": "2025-12-25",
+    "tipo": "inamovible",
+    "nombre": "Navidad",
+    "descripcion": "Conmemoración cristiana del nacimiento de Jesús. En Argentina, es también una celebración familiar y cultural muy significativa."
+  }
+]
